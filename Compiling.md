@@ -2,7 +2,7 @@
 
 ```
 cmake -B build/linux-x64-release -DCMAKE_BUILD_TYPE=Release -DLIBRETRO=ON
-cd build/linux-x64
+cd build/linux-x64-release
 make -j$(getconf _NPROCESSORS_ONLN)
 ```
 
