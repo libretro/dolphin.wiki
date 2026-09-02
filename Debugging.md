@@ -7,3 +7,7 @@ Ignore jit raised faults:
 `(gdb) handle SIGSEGV nostop noprint pass`
 
 `(gdb) run`
+
+OR
+
+`(gdb) handle SIGSEGV stop print`
