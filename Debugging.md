@@ -11,3 +11,7 @@ Ignore jit raised faults:
 OR
 
 `(gdb) handle SIGSEGV stop print`
+
+`(gdb) run`
+
+`(gdb) thread apply all bt`
