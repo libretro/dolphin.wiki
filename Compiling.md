@@ -9,7 +9,7 @@ make -j$(getconf _NPROCESSORS_ONLN)
 ### Windows (MSVC)
 
 ```
-cmake -B build/win64-msvc-release -DLIBRETRO=ON -DCMAKE_BUILD_TYPE=Release -G"Visual Studio 17 2022" -A x64
+cmake -B build/win64-msvc-release -DLIBRETRO=ON -DCMAKE_BUILD_TYPE=Release -G"Visual Studio 18 2026" -A x64
 cd build/win64-msvc-release
 cmake --build . --target dolphin_libretro --config Release
 ```
